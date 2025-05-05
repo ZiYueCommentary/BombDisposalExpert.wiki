@@ -1,3 +1,6 @@
+> [!WARNING]
+> Deprecated old wiki.
+
 * Right click TNT with Shears to remove gunpowder of TNT.
   * No gunpowder TNT won't explode.
 
